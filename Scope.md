@@ -1,0 +1,1 @@
+Global scope is used to launch top-level coroutines which are operating on the whole application lifetime and are not canceled prematurely.
