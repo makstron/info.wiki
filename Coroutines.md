@@ -1,0 +1,1 @@
+Essentially, coroutines are light-weight threads.
