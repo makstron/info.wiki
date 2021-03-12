@@ -6,4 +6,4 @@
 
 #### [--Unit tests](https://github.com/makstron/info/wiki/Unit-tests)
 #### [--Instrumented tests](https://github.com/makstron/info/wiki/Instrumented-tests)
-#### [--Unit tests](https://github.com/makstron/info/wiki/Unit-tests)
+#### [--Ui tests](https://github.com/makstron/info/wiki/Ui-tests)
