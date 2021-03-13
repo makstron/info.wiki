@@ -28,6 +28,24 @@ public void infinity() {
 * @Rule - аннотация для правила
 * @RuleChain - последовательность правил
 
+Custom rule
+```java
+public class OpenFeedbackRule implements TestRule {
+    @Override public Statement apply(final Statement base, final Description description) {
+        return new Statement() {
+            @Override public void evaluate() throws Throwable {
+                //actions before a test
+                try {
+                    base.evaluate(); // This will run the test.
+                } finally {
+                    //actions after a test
+                }
+            }
+        };
+    }
+}
+```
+
 ```java
 public static class UseRuleChain {
     @Rule
