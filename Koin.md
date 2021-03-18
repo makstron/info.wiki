@@ -12,14 +12,6 @@ To build a new KoinApplication, use the following functions:
 
 The GlobalContext is a default JVM context strategy for Koin. It's called by startKoin and register to GlobalContext. This will allow us to register a different kind of context, in the perspective of Koin Multiplatform.
 
-You can NOT call the `startKoin` function more than once.
-
-But you can use directly the `loadKoinModules()` or `unloadKoinModules()` functions.
-```kotlin
-    loadKoinModules(module1,module2 ...)
-    unloadKoinModules(module1,module2 ...)
-```
-
 For initiate Koin in a Global scope
 ```kotlin
 // start a KoinApplication in Global context
@@ -48,6 +40,14 @@ To configure your KoinApplication instance, you can use any of the following fun
 * `properties()` - load HashMap properties into Koin container
 * `fileProperties()` - load properties from given file into Koin container
 * `environmentProperties()` - load properties from OS environment into Koin container
+
+You can NOT call the `startKoin` function more than once.
+
+But you can use directly the `loadKoinModules()` or `unloadKoinModules()` functions.
+```kotlin
+    loadKoinModules(module1,module2 ...)
+    unloadKoinModules(module1,module2 ...)
+```
 
 ### [Stop Koin](https://insert-koin.io/docs/reference/koin-core/start-koin#stop-koin---closing-all-resources)
 
