@@ -86,3 +86,6 @@ fun main() {
   val car = Car(ServiceLocator.resolve<Engine>())
 }
 ```
+
+### Sources
+#### [Dependency Injection или Service Locator?](https://habr.com/ru/post/488072/)
