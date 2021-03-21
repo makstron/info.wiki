@@ -1,5 +1,54 @@
 It is Service Locator, not a DI. But can be used as a DI.
 
+### [Setup](https://insert-koin.io/docs/setup/v2)
+
+Current Version
+```gradle
+// latest version
+koin_version = '2.2.2'
+```
+
+Core features
+```gradle
+// Koin for Kotlin
+implementation "org.koin:koin-core:$koin_version"
+// Koin extended & experimental features
+implementation "org.koin:koin-core-ext:$koin_version"
+// Koin for Unit tests
+testImplementation "org.koin:koin-test:$koin_version"
+// Koin for Java developers is now part of core
+// implementation "org.koin:koin-java:$koin_version"
+```
+
+Android
+```gradle
+// Koin for Android
+implementation "org.koin:koin-android:$koin_version"
+// Koin Android Scope features
+implementation "org.koin:koin-android-scope:$koin_version"
+// Koin Android ViewModel features
+implementation "org.koin:koin-android-viewmodel:$koin_version"
+// Koin Android Experimental features
+implementation "org.koin:koin-android-ext:$koin_version"
+```
+
+AndroidX
+```gradle
+// Koin AndroidX Scope features
+implementation "org.koin:koin-androidx-scope:$koin_version"
+// Koin AndroidX ViewModel features
+implementation "org.koin:koin-androidx-viewmodel:$koin_version"
+// Koin AndroidX Fragment features
+implementation "org.koin:koin-androidx-fragment:$koin_version"
+// Koin AndroidX WorkManager
+implementation "org.koin:koin-androidx-workmanager:$koin_version"
+// Koin AndroidX Jetpack Compose
+implementation "org.koin:koin-androidx-compose:$koin_version"
+// Koin AndroidX Experimental features
+implementation "org.koin:koin-androidx-ext:$koin_version"
+```
+
+
 ### [Start Koin](https://insert-koin.io/docs/reference/koin-core/start-koin)
 
 A `KoinApplication` instance is a Koin container instance configuration.
