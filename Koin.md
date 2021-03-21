@@ -64,20 +64,26 @@ The GlobalContext is a default JVM context strategy for Koin. It's called by sta
 For initiate Koin in a Global scope
 ```kotlin
 // start a KoinApplication in Global context
-startKoin {
-    // use Android logger - Level.INFO by default
-    androidLogger(Level.DEBUG)
+class App : Application() {
 
-    //inject Android context
-    androidContext(this@DbMakerApplication)
-    //or 
-    androidContext(/* your android context */)
-
-    // use properties from assets/koin.properties
-    androidFileProperties()
-
-    // declare used modules
-    modules(viewModelsModule + useCasesModule + repositoriesModule + dataSourcesModule + dbModule + retrofitModule)
+    override fun onCreate() {
+        super.onCreate()
+        startKoin {
+            // use Android logger - Level.INFO by default
+            androidLogger(Level.DEBUG)
+        
+            //inject Android context
+            androidContext(this@DbMakerApplication)
+            //or 
+            androidContext(/* your android context */)
+        
+            // use properties from assets/koin.properties
+            androidFileProperties()
+        
+            // declare used modules
+            modules(viewModelsModule + useCasesModule + repositoriesModule + dataSourcesModule + dbModule + retrofitModule)
+        }
+    }
 }
 ```
 
