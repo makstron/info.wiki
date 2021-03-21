@@ -16,9 +16,17 @@ For initiate Koin in a Global scope
 ```kotlin
 // start a KoinApplication in Global context
 startKoin {
-    // declare used logger
+    // use Android logger - Level.INFO by default
     androidLogger(Level.DEBUG)
+
+    //inject Android context
     androidContext(this@DbMakerApplication)
+    //or 
+    androidContext(/* your android context */)
+
+    // use properties from assets/koin.properties
+    androidFileProperties()
+
     // declare used modules
     modules(viewModelsModule + useCasesModule + repositoriesModule + dataSourcesModule + dbModule + retrofitModule)
 }
@@ -62,6 +70,19 @@ A Koin module gather definitions that you will inject/combine for your applicati
 
 Components doesn't have to be necessarily in the same module. A module is a logical space to help you organize your definitions, and can depend on definitions from other module. Definitions are lazy, and then are resolved only when a a component is requesting it.
 
+#### Getting Android context inside a Module
+
+The `androidContext()` & `androidApplication()` functions allows you to get the Context instance in a Koin module, to help you simply write expression that requires the Application instance.
+
+```kotlin
+val appModule = module {
+    // create a Presenter instance with injection of R.string.mystring resources from Android
+    factory {
+        MyPresenter(androidContext().resources.getString(R.string.mystring))
+    }
+}
+```
+
 
 ### [Definitions](https://insert-koin.io/docs/reference/koin-core/definitions)
 
@@ -74,6 +95,7 @@ To describe your content in a module, you can use the following functions:
 * `scope { // scope group }` - define a logical group for scoped definition
 * `scoped { //definition }` - provide a bean definition that will exists only in a scope
 * `named()` -  function allow you to give a qualifier either by a string, an enum or a type. It is used to name your definitions.
+* `by inject()` - lazy evaluated instance from Koin container
 
 ```kotlin
 class DbConnectionsVM(application: Application, var connectionsUseCase: DbConnectionsUseCaseI) : AndroidViewModel(application)
@@ -107,6 +129,24 @@ val someModule = module {
     single {    Db.getInstance()    }
 }
 ```
+
+Activity, Fragment & Service are extended with the KoinComponents extension. You gain access to: `by inject()`, `get()`
+
+```kotlin
+class DetailActivity : AppCompatActivity() {
+    // Lazy injected Presenter instance
+    val presenter : Presenter by inject()
+
+    // Retrieve a UseCase instance
+    val useCase : UseCase = get()
+
+    //get your view model
+    val vm: MyViewModel by viewModel()
+   ...
+}
+```
+
+If you need to `inject()` or `get()` an instance from another class, just tag it with `KoinComponent` interface.
 
 #### Create instances at the start
 
@@ -150,7 +190,75 @@ module(override#true) {
 }
 ```
 
+### [Properties](https://insert-koin.io/docs/reference/koin-core/properties)
+
+Koin can handle properties from environment or external property file, to help you inject values into your definitions.
+
+In a Koin module, you can get a property by its key:
+
+```kotlin
+    // Key - value
+    server_url=http://service_url
+```
+
 ### [Scopes](https://insert-koin.io/docs/reference/koin-core/scopes)
+
+Scope is a fixed duration of time or method calls in which an object exists. Another way to look at this is to think of scope as the amount of time an object’s state persists. When the scope context ends, any objects bound under that scope cannot be injected again (they are dropped from the container).
+
+By default in Koin, we have 3 kind of scopes:
+
+* `single` - definition, create an object that persistent with the entire container lifetime (can't be dropped).
+* `factory` - definition, create a new object each time. Short live. No persistence in the container (can't be shared).
+* `scoped` - definition, create an object that persistent tied to the associated scope lifetime.
+
+Components related to the UI parts must be released on soon as we don't need them anymore.
+
+* long live components (Services, Data Repository ...) - used by several screens, never dropped
+> Long live components can be easily described as `single` definitions.
+* medium live components (user sessions ...) - used by several screens, must be dropped after an amount of time
+> 
+* short live components (views) - used by only one screen & must be dropped at the end of the screen
+
+* 
+
+
+To declare a scoped definition, use the scoped function like follow. A scope gathers scoped definitions as a logical unit of time.
+
+```kotlin
+module {
+    scope<MyType>{
+        scoped { Presenter() }
+        // ...
+    }
+}
+```
+
+A Koin Scope is defined by its:
+* scope name - scope's qualifier
+* scope id - unique identifier of the scope instance
+
+
+From a Koin instance, you can access:
+
+* `createScope(id : ScopeID, scopeName : Qualifier)` - create a closed scope instance with given id and scopeName
+* `getScope(id : ScopeID)` - retrieve a previously created scope with given id
+* `getOrCreateScope(id : ScopeID, scopeName : Qualifier)` - create or retrieve if already created, the closed scope instance with given id and scopeName
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
