@@ -304,6 +304,8 @@ From a Koin instance, you can access:
 
 https://medium.com/@sreeharikv112/dependency-injection-using-koin-4de4a3494cbe
 
+https://proandroiddev.com/understanding-android-scopes-with-koin-cfe6b60ca579
+
 
 
 
