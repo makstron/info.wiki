@@ -86,6 +86,10 @@ class AppModule{
 }
 ```
 
+## @Provide 
+
+Методы внутри @Module, “говорящие Dagger, как мы хотим сконструировать и предоставить зависимость
+
 ## @Component
 
 Компонент является связующим звеном между модулями и просителями зависимостей. 
@@ -129,9 +133,194 @@ public interface AppComponent {
 ```
 А реализация метода остается за даггером.
 
+## Lazy
+
+Ленивое создание объекта
+
+Оборачиваем NetworkUtils в Lazy
+```java
+import dagger.Lazy
+
+class MainActivity : AppCompatActivity() {
+
+   lateinit var networkUtilsLazy: Lazy<NetworkUtils>
+
+   override fun onCreate(savedInstanceState: Bundle?) {
+       networkUtilsLazy = (application as App).appComponent.getNetworkUtils()
+       
+       //створить або віддасть раніше створений networkUtils
+       val networkUtils = networkUtilsLazy.get()
+   }
+}
+```
+На стороне компонента
+```java
+@Component(modules = [...])
+interface AppComponent {
+   fun getNetworkUtils(): NetworkUtils
+}
+```
+
+## Provider
+
+При каждом вызове get будет создавать новый объект
+
+```java
+import javax.inject.Provider
+
+class MainActivity : AppCompatActivity() {
+
+   lateinit var networkUtils: Provider<NetworkUtils>
+
+   override fun onCreate(savedInstanceState: Bundle?) {
+       networkUtilsLazy = (application as App).appComponent.getNetworkUtils()
+       
+       //створюватиме networkUtils щоразу
+       val networkUtils = networkUtilsProvider.get()
+   }
+}
+```
+На стороне компонента
+```java
+@Component(modules = [...])
+interface AppComponent {
+   fun getNetworkUtils(): NetworkUtils
+}
+```
+
+## @Named
+
+Если необходимо провайдить несколько объектов одного типа
+
+```java
+@Module
+public class AppModule {
+
+    @Provides
+    @Singleton
+    @Named("SingleThread")
+    public Executor provideSingleThreadExecutor() {
+        return Executors.newSingleThreadExecutor();
+    }
+
+    @Provides
+    @Singleton
+    @Named("MultiThread")
+    public Executor provideMultiThreadExecutor() {
+        return Executors.newCachedThreadPool();
+    }
+
+}
+
+```
+```java
+public class MainActivity extends AppCompatActivity {
+
+    @Inject
+    @Named("SingleThread")
+    Executor singleExecutor;
+
+    @Inject
+    @Named("MultiThread")
+    Executor multiExecutor;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        MyApplication.getInstance().getAppComponent().inject(this);
+        setContentView(R.layout.activity_main);
+    }
+}
+
+//  OR
+
+@Component(modules = [...])
+interface AppComponent {
+ 
+   @Named("SingleThread")
+   fun getSingleExecutor(): ServerApi
+   
+}
+
+```
+
+## @Qualifier
+
+Если необходимы разные объекты одного типа
+
+Вместо аннотации @Named с текстовым значением можно создавать свои аннотации.<br>
+Для этого необходимо использовать Qualifier.
+
+Создадим две аннотации: Prod и Dev:
+```java
+@Qualifier
+@Retention(AnnotationRetention.RUNTIME)
+annotation class Prod
+```
+```java
+@Qualifier
+@Retention(AnnotationRetention.RUNTIME)
+annotation class Dev
+```
+
+Используем их вместо аннотации Named:
+
+```java
+@Prod
+@Provides
+fun provideServerApiProd(): ServerApi {
+   return ServerApi("prod.server.com")
+}
+ 
+@Dev
+@Provides
+fun provideServerApiDev(): ServerApi {
+   return ServerApi("dev.server.com")
+}
+```
+
+Добавление аргумента к аннотации
+
+```java
+@Qualifier
+@Retention(AnnotationRetention.RUNTIME)
+annotation class Prod(val value: String = "")
+
+@Component(modules = [...])
+interface AppComponent {
+   @Prod("2")
+   fun getServerApiProd(): ServerApi
+}
+```
 
 
 
+
+
+## @Singleton
+
+Это Scope-аннотация, предоставляемая Даггером. Если перед методом, который провайдит зависимость, поместить @Singleton, то Даггер при инициализации Компонента, создаст единственный экземпляр помеченной зависимости, то есть синглтон. И при каждом затребовании данной зависимости будет предоставлять этот единственный экземпляр.
+
+
+
+## @Scope
+
+Предоставляют возможность создания глобальных и "локальных синглтонов"
+
+Приведем некоторые особенности Scope-аннотаций:
+
+1. Обычно scope-аннотации задаются для Компонента и provide-метода.
+2. Если хоть один provide-метод имеет scope-аннотацию, то Компонент должен иметь точно такую же scope-аннотацию.
+3. Компонент может быть "unscoped", только если во всех его модулях все provide-методы также "unscoped".
+4. Все scope-аннотации в рамках одного компонента (то есть для всех модулей с provide-методами, входящих в состав Компонента, и у самого Компонента) должны быть одинаковыми.
+
+
+
+
+
+
+@Documented
+@Retention(RUNTIME)
 
 
 https://medium.com/android-news/7-steps-to-implement-dagger-2-in-android-dabc16715a3a
