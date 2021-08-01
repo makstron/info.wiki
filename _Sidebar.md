@@ -1,6 +1,6 @@
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
-### [--SOLID](https://github.com/makstron/info/wiki/Theory#solid)
-### [--GRASP](https://github.com/makstron/info/wiki/Theory#grasp)
+### [--SOLID](https://github.com/makstron/info/wiki/SOLID)
+### [--GRASP](https://github.com/makstron/info/wiki/GRASP)
 ### [--GOF Patterns](https://github.com/makstron/info/wiki/GOF-patterns)
 
 ## [Kotlin](https://github.com/makstron/info/wiki/Kotlin)
