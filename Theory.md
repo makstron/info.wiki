@@ -41,7 +41,7 @@ https://uk.wikipedia.org/wiki/GRASP
 
 Породжуючі шаблони — це шаблони проєктування, що абстрагують процес побудови об'єктів. Вони допоможуть зробити систему незалежною від способу створення, композиції та представлення її об'єктів.
 
-* [Абстрактна фабрика (Abstract Factory)](https://github.com/makstron/info/wiki/_new#%D0%90%D0%B1%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D0%B0-%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0-abstract-factory)
+* [Абстрактна фабрика (Abstract Factory)](https://github.com/makstron/info/wiki/GOF-patterns#%D0%90%D0%B1%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D0%B0-%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0-abstract-factory)
 * Будівник (Builder)
 * Впровадження залежностей (Dependency Injection)
 * Одинак (Singleton)
