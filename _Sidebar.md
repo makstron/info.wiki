@@ -1,7 +1,7 @@
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
-### [SOLID](https://github.com/makstron/info/wiki/Theory#solid)
-### [GRASP](https://github.com/makstron/info/wiki/Theory#grasp)
-### [GOF Patterns](https://github.com/makstron/info/wiki/GOF-patterns)
+### [--SOLID](https://github.com/makstron/info/wiki/Theory#solid)
+### [--GRASP](https://github.com/makstron/info/wiki/Theory#grasp)
+### [--GOF Patterns](https://github.com/makstron/info/wiki/GOF-patterns)
 
 ## [Kotlin](https://github.com/makstron/info/wiki/Kotlin)
 ### [--Coroutines](https://github.com/makstron/info/wiki/Coroutines)
