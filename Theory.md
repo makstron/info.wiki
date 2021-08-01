@@ -41,47 +41,44 @@ https://uk.wikipedia.org/wiki/GRASP
 
 Породжуючі шаблони — це шаблони проєктування, що абстрагують процес побудови об'єктів. Вони допоможуть зробити систему незалежною від способу створення, композиції та представлення її об'єктів.
 
-Абстрактна фабрика (Abstract Factory)
-Будівник (Builder)
-Впровадження залежностей (Dependency Injection)
-Одинак (Singleton)
-Прототип (Prototype)
-Фабричний метод (Factory Method)
-Отримання ресурсу є ініціалізація (Resource Acquisition Is Initialization)
-Відкладена ініціалізація (Lazy initialization)
-Пул об'єктів (Object pool)
-Мультитон (Multiton pattern)
+* [Абстрактна фабрика (Abstract Factory)](https://github.com/makstron/info/wiki/_new#%D0%90%D0%B1%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BD%D0%B0-%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0-abstract-factory)
+* Будівник (Builder)
+* Впровадження залежностей (Dependency Injection)
+* Одинак (Singleton)
+* Прототип (Prototype)
+* Фабричний метод (Factory Method)
+* Отримання ресурсу є ініціалізація (Resource Acquisition Is Initialization)
+* Відкладена ініціалізація (Lazy initialization)
+* Пул об'єктів (Object pool)
+* Мультитон (Multiton pattern)
 
 ### Structural (Структурні)
 
 Структурні шаблони — шаблони проєктування, у яких розглядається питання про те, як із класів та об'єктів утворюються більші за розмірами структури.
 
-Адаптер (Adapter)
-Декоратор (Decorator)
-Замісник (Proxy)
-Компонувальник (Composite)
-Міст (Bridge)
-Легковаговик (Flyweight)
-Фасад (Facade)
-Модуль
+* Адаптер (Adapter)
+* Декоратор (Decorator)
+* Замісник (Proxy)
+* Компонувальник (Composite)
+* Міст (Bridge)
+* Легковаговик (Flyweight)
+* Фасад (Facade)
+* Модуль
 
 
 ### Behavioral (Поведінки)
 
 Шаблони поведінки — шаблони проєктування, що пов'язані з алгоритмами та розподілом обов'язків поміж об'єктів. Мова в них йде не тільки про самі об'єкти та класи, але й про типові способи їхньої взаємодії. Шаблони поведінки характеризують складний потік керування, котрий досить важко прослідкувати під час виконання програми. Увага акцентована не на потоці керування, а на зв'язках між об'єктами.
 
-Відвідувач (Visitor)
-Інтерпретатор (Interpreter)
-Ітератор (Iterator)
-Команда (Command)
-Ланцюг обов'язків (Chain of Responsibility)
-Посередник (Mediator)
-Точка входу (Front controller)
-Спостерігач (Observer)
-Стан (State)
-Стратегія (Strategy)
-Знімок (Memento)
-Шаблонний метод (Template Method)
-
-
-### 
+* Відвідувач (Visitor)
+* Інтерпретатор (Interpreter)
+* Ітератор (Iterator)
+* Команда (Command)
+* Ланцюг обов'язків (Chain of Responsibility)
+* Посередник (Mediator)
+* Точка входу (Front controller)
+* Спостерігач (Observer)
+* Стан (State)
+* Стратегія (Strategy)
+* Знімок (Memento)
+* Шаблонний метод (Template Method)
