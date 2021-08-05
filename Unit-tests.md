@@ -27,13 +27,31 @@ or
 testImplementation(platform('org.junit:junit-bom:5.7.2'))
 testImplementation('org.junit.jupiter:junit-jupiter')
 ```
-## 1
+## Some useful info
 
-Ctrl + Shift + T <br>
+Ctrl + Shift + T - for create new test for current class
 
-## 1
+## Annotations
+
+### @Test
+Denotes that a method is a test method
+Методы для выполнения тестов, будут вызваны при запуске теста
+
+### @BeforeEach
+Denotes that the annotated method should be executed before **each** @Test, @RepeatedTest, @ParameterizedTest, or @TestFactory method in the current class
+
+### @AfterEach
+Denotes that the annotated method should be executed after **each** @Test, @RepeatedTest, @ParameterizedTest, or @TestFactory method in the current class
+
+### @BeforeAll
+Denotes that the annotated method should be executed before **all** @Test, @RepeatedTest, @ParameterizedTest, and @TestFactory methods in the current class
+
+### @AfterAll
+Denotes that the annotated method should be executed after **all** @Test, @RepeatedTest, @ParameterizedTest, and @TestFactory methods in the current class
 
 ### @DisplayName
+Declares a custom display name for the test class or test method.
+
 Отображаемое название теста<br>
 Значение аннотации имеет приоритет перед названием функции<br>
 Аннотация применима и к классу
@@ -48,6 +66,14 @@ class HelloJunit5Test {
     }
 }
 ```
+
+
+## Assertions
+Assertion'ы находятся в классе org.junit.jupiter.Assertions и являются статическими методами.<br>
+
+
+
+
 
 
 
