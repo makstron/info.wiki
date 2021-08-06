@@ -7,6 +7,8 @@
 ### [--Coroutines](https://github.com/makstron/info/wiki/Coroutines)
 #### [----Scope](https://github.com/makstron/info/wiki/Scope)
 
+## [Java](https://github.com/makstron/info/wiki/Java)
+
 ## [Architecture](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
 #### [----DI vs Service-Locator](https://github.com/makstron/info/wiki/DI--vs--Service-Locator)
