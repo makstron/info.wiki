@@ -22,6 +22,7 @@ testImplementation('org.junit.jupiter:junit-jupiter')
 
 Ctrl + Shift + T - for create new test for current class
 
+
 ## Annotations
 
 ### @Test
@@ -58,10 +59,113 @@ class HelloJunit5Test {
 }
 ```
 
+### @Disabled
+
+Used to disable a test class or test method; analogous to JUnit 4’s @Ignore. Such annotations are not inherited.
+
+```java
+@Disabled("Disabled until bug #2019 has been fixed!")
+public class DisabledClassTest {
+
+    @Disabled("Disabled until CustomerService is up!")
+    @Test
+    void testCustomerServiceGet() {
+        assertEquals(2, 1 + 1);
+    }
+
+}
+```
+
 
 ## Assertions
 Assertion'ы находятся в классе org.junit.jupiter.Assertions и являются статическими методами.<br>
 
+### Базовые assertion'ы
+
+```java
+@Test
+fun `Base assertions`() {
+    assertEquals("a", "a")
+    assertEquals(2, 1 + 1, "Optional message") // последним аргументом является сообщение, выводимое в случае ошибки
+    assertEquals(2, 1 + 1, { "Assertion message " + "can be lazily evaluated" }) //лямбда-выражение вычисляется только в случае неудачного прохождения теста
+    assertTrue(b)
+    assertEquals(1.32, 2.05 - 0.73, 0.0001) // для дробных чисел позволяет указать дельту
+    assertArrayEquals({1,2,3}, {1,2,3}) // Сравнивает массивы различных типов
+    assertNull(null); // passed
+    assertNotNull(null); // failed
+    assertSame(obj, obj2); // use equals()
+    assertNotSame(obj, obj2); // use equals()
+    
+    fail(); // Метод, который без всякой проверки просто завершит ваш тест неудачей
+}
+```
+
+### Групповые assertion'ы
+
+```java
+class Person(val firstName: String, val lastName: String)
+```
+```java
+import org.junit.jupiter.api.Assertions.assertAll
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.function.Executable
+
+class HelloJunit5Test {
+
+    @Test
+    fun `Grouped assertions`() {
+        val person = Person("John", "Doe")
+        assertAll("person",
+                Executable { assertEquals("John", person.firstName) },
+                Executable { assertEquals("Doe", person.lastName) }
+        )
+    }
+}
+```
+
+### Проверка времени выполнения тестов
+
+```java
+@Test
+fun `Timeout not exceeded`() {
+    // Тест упадёт после выполнения лямбда-выражения, если оно превысит 1000 мс
+    // Лямбда-выражение выполняется полностью, даже когда время выполнения уже превысило допустимое
+    assertTimeout(ofMillis(1000)) {
+        print("Выполняется операция, которая займёт не больше 1 секунды")
+        Thread.sleep(3)
+    }
+}
+```
+```java
+@Test
+fun `Timeout not exceeded with preemptively exit`() {
+    // Тест упадёт, как только время выполнения превысит 1000 мс
+    assertTimeoutPreemptively(ofMillis(1000)) {
+        print("Выполняется операция, которая займёт не больше 1 секунды")
+        Thread.sleep(3)
+    }
+}
+```
+
+## Assumptions
+
+Assumption'ы предоставляют возможность выполнения тестов только в случае выполнения определённых условий<br>
+Предположения позволяют указать условия, при которых должен выполняться тест-кейс. Если эти условия выполнения теста не соблюдаются, тест автоматически считается успешным.
+
+```java
+public boolean isTestEnvironment()
+{
+    // logic to test environment detection
+}
+
+@Test
+public void testEJB()
+{
+    assumeTrue(isTestEnvironment())
+    // call to EJB goes here
+}
+```
 
 
 
@@ -69,4 +173,7 @@ Assertion'ы находятся в классе org.junit.jupiter.Assertions и 
 
 
 
-https://habr.com/ru/post/346452/
+
+<br><br><br>
+[Source](https://habr.com/ru/post/346452/)
+[Source](https://habr.com/ru/post/337700/)
