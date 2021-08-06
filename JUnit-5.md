@@ -76,6 +76,15 @@ public class DisabledClassTest {
 }
 ```
 
+### @RepeatedTest
+Число повторений теста
+```java
+@RepeatedTest(10, name = "{displayName} {currentRepetition} из {totalRepetitions}")
+fun `Повторяемый тест`() {
+
+}
+```
+
 
 ## Assertions
 Assertion'ы находятся в классе org.junit.jupiter.Assertions и являются статическими методами.<br>
@@ -153,17 +162,17 @@ fun `Timeout not exceeded with preemptively exit`() {
 Assumption'ы предоставляют возможность выполнения тестов только в случае выполнения определённых условий<br>
 Предположения позволяют указать условия, при которых должен выполняться тест-кейс. Если эти условия выполнения теста не соблюдаются, тест автоматически считается успешным.
 
-```java
-public boolean isTestEnvironment()
-{
-    // logic to test environment detection
-}
+Assumptions class provides following overloaded methods.
+1. Assumptions.assumeTrue() –  If the  condition is true, then run the test, else aborting the test.
+2. Assumptions.false() –  If the  condition is false, then run the test, else aborting the test.
+3. Assumptions.assumingThat() –   is much more flexible, If condition is true then executes, else do not abort test continue rest of code in test.
 
+```java
 @Test
 public void testEJB()
 {
-    assumeTrue(isTestEnvironment())
-    // call to EJB goes here
+    assumeTrue(System.getProperty("java.version").startsWith("1.8"))
+    // test something here
 }
 ```
 
@@ -175,5 +184,6 @@ public void testEJB()
 
 
 <br><br><br>
-[Source](https://habr.com/ru/post/346452/)
-[Source](https://habr.com/ru/post/337700/)
+[JUnit 5 User Guide](https://junit.org/junit5/docs/current/user-guide/)<br>
+[Тестирование с помощью JUnit 5 на Kotlin](https://habr.com/ru/post/346452/)<br>
+[10 интересных нововведений в JUnit 5](https://habr.com/ru/post/337700/)<br>
