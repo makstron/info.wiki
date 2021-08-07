@@ -3,7 +3,7 @@
 Truth is a fluent and flexible open-source testing framework designed to make test assertions and failure messages more readable.
 
 
-## Dependencies
+## Implementation
 
 Gradle
 ```java
