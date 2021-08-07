@@ -23,7 +23,7 @@
 ### [-- Instrumented tests](https://github.com/makstron/info/wiki/Instrumented-tests)
 ### [-- Ui tests](https://github.com/makstron/info/wiki/Ui-tests)
 ### [-- JUnit-5](https://github.com/makstron/info/wiki/JUnit-5)
-### [-- hamcrest](https://github.com/makstron/info/wiki/hamcrest)
+### [-- Hamcrest](https://github.com/makstron/info/wiki/hamcrest)
 ### [-- Google Truth](https://github.com/makstron/info/wiki/Google-Truth)
 
 
