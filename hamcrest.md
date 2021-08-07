@@ -2,8 +2,14 @@ Hamcrest is the well-known framework used for unit testing in the Java ecosystem
 
 Hamcrest is commonly used with junit and other testing frameworks for making assertions. Specifically, instead of using junit‘s numerous assert methods, we only use the API's single assertThat statement with appropriate matches.
 
+## Implementation
 
-
+Gradle
+```java
+dependencies {
+  testImplementation "org.hamcrest:hamcrest:2.2"
+}
+```
 
 ## assertThat
 Более читаемая форма.<br>
