@@ -66,3 +66,120 @@ launch {
 }
 ```
 
+## close
+
+Метод close - это явный сигнал о том, что данные больше передаваться не будут. В этом случае в канал помещается специальное служебное значение Closed. Если получатель попробует получить данные после закрытия канала (или уже ждет данные в момент закрытия), то метод receive получит этот Closed и выбросит исключение **ClosedReceiveChannelException**
+
+Форма получения данных (вместо метода receive):
+```java
+launch {
+   for (element in channel) {
+       // ...
+   }
+}
+```
+
+
+## cancel
+
+Кроме закрытия канала, его можно отменить. Это то же самое, что и закрытие, только с очисткой буфера.
+
+Еще одно отличие cancel от close в том, что при попытке вызвать receive для отмененного канала будет выброшено исключение **CancellationException**
+
+И цикл ```for (element in channel) {``` также выбросит **CancellationException**<br>
+Оно не приведет к крэшу, а просто отменит корутину, в которой оно произошло.
+
+
+## capacity
+
+### Фиксированное значение
+Указав число, мы получим канал с буфером указанного размера
+
+```java
+val channel = Channel<Int>(2)
+````
+
+### Conflated
+
+В этом режиме буфера нет. Канал способен хранить в себе только одно значение. Но теперь каждый send не ждет, пока получатель заберет значение, а просто оставляет его в канале. При этом send своими данными перезаписывает данные предыдущего send.
+
+```java
+val channel = Channel<Int>(Channel.Factory.CONFLATED)
+```
+
+### Unlimited
+
+Размер буфера в таком канале ограничен только количеством доступной памяти.
+
+```java
+val channel = Channel<Int>(Channel.Factory.UNLIMITED)
+```
+
+
+### Buffered
+
+Канал с размером буфера = 64 по умолчанию. Это значение можно поменять в JVM.
+
+```java
+val channel = Channel<Int>(Channel.Factory.BUFFERED)
+```
+
+
+## produce
+## consume
+## BroadcastChannel
+## trySend
+
+https://startandroid.ru/ru/courses/kotlin/29-course/kotlin/613-urok-18-korutiny-kanaly.html
+
+
+# Flow
+
+
+
+## Билдеры
+ 
+### flow
+
+В билдер мы передаем блок кода, который будет запущен, когда получатель запустит этот Flow. Методом emit мы отправляем данные получателю.
+
+```java
+val flow = flow {
+   emit("a")
+   emit("b")
+   emit("c")
+}
+```
+
+### asFlow
+
+```java
+val flow = listOf("a","b","c").asFlow()
+```
+
+### flowOf
+
+```java
+val flow = flowOf("a","b","c")
+```
+
+### from suspend fun
+
+Если есть suspend функция, которая ничего не принимает на вход и возвращает результат то можно использовать ссылку на нее, чтобы создать Flow
+
+```java
+suspend fun getData(): Data
+```
+
+```java
+val flow = ::getData.asFlow()
+```
+
+
+## Операторы
+
+* Intermediate - добавляют в Flow различные преобразования данных, но не запускают его (создаст обертки flow поверх flow)
+>  map, filter, take, zip, combine, withIndex, scan, debounce, distinctUntilChanged, drop, sample, onEach, onStart, OnCompletion, onEmpty, transform
+* Terminal - запускают Flow и работают с результатом его работы, результатом их работы является не Flow, а данные, полученные из Flow и обработанные определенным образом.
+> collect, single, reduce, count, first, toList, toSet, fold
+
