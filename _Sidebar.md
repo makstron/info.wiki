@@ -6,6 +6,7 @@
 ## [Kotlin](https://github.com/makstron/info/wiki/Kotlin)
 ### [--Coroutines](https://github.com/makstron/info/wiki/Coroutines)
 #### [----Scope](https://github.com/makstron/info/wiki/Scope)
+#### [----Concurrency](https://github.com/makstron/info/wiki/Concurrency)
 
 ## [Java](https://github.com/makstron/info/wiki/Java)
 
