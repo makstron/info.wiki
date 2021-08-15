@@ -44,6 +44,12 @@ withContext(Dispatchers.IO + NonCancellable) {
 runBlocking не предполагается к использованию в основном коде Android приложения.<br>
 
 
+# Dispatcher
+
+## 
+## 
+## 
+
 
 # Channel
 
@@ -179,7 +185,8 @@ val flow = ::getData.asFlow()
 ## Операторы
 
 * Intermediate - добавляют в Flow различные преобразования данных, но не запускают его (создаст обертки flow поверх flow)
->  map, filter, take, zip, combine, withIndex, scan, debounce, distinctUntilChanged, drop, sample, onEach, onStart, OnCompletion, onEmpty, transform
+>  map, filter, take, zip, combine, withIndex, scan, debounce, distinctUntilChanged, drop, sample, onEach, onStart, OnCompletion, onEmpty, transform, flowOn, buffer, produceIn, catch, retry
 * Terminal - запускают Flow и работают с результатом его работы, результатом их работы является не Flow, а данные, полученные из Flow и обработанные определенным образом.
 > collect, single, reduce, count, first, toList, toSet, fold
 
+### 
