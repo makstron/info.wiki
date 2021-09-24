@@ -1,7 +1,7 @@
 Dagger is a fully static, compile-time dependency injection framework for Java, Kotlin, and Android.
 
 * [Setup](https://github.com/makstron/info/wiki/Dagger/#setup)
-* [@Inject](https://github.com/makstron/info/wiki/Dagger/#inject)
+* [@Inject](#inject)
 
 ## Setup
 
