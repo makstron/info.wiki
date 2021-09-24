@@ -14,6 +14,7 @@ Dagger is a fully static, compile-time dependency injection framework for Java, 
 * [@Qualifier](#qualifier)
 * [@Singleton](#singleton)
 * [@Scope](#scope)
+* [@Reusable](#reusable)
 
 ## Setup
 
@@ -163,7 +164,16 @@ fun app(@AppId appId: String): Builder
 
 ## @SubComponent
 
+Subcomponents - Use this when you want to keep two components coupled.
+
 Сабкомпоненты - это просто компоненты, которые наследуют и расширяют родительский компонент. Т.е. кроме объектов в своих модулях, они видят и все объекты из модулей родительского компонента. 
+
+Особенности:
+* Необходимо прописывать в интерфейсе родителя метод получения Сабкомпонента
+* Для Сабкомпонента доступны все объекты родителя
+* Родитель может быть только один
+
+Разработчик сам контролирует время жизни сабкомпонента (пока на него есть ссылки)
 
 ```java
 @Subcomponent(modules={MailModule.class})
@@ -183,6 +193,50 @@ public interface AppComponent {
 }
 ```
 А реализация метода остается за даггером.
+
+## Component dependencies
+
+Component dependencies - Use this when you want to keep two components independent.
+
+Особенности Component dependencies:
+* Два зависимых компонента не могут иметь одинаковый scope.
+* Родительский компонент в своем интерфейсе должен явно задавать объекты, которыми могут пользоваться зависимые компоненты.
+* Компонент может зависеть от нескольких компонент.
+
+```kotlin
+//parent component
+@Component(modules = [])
+interface AppComponent {
+    fun context(): Context;
+    fun provideUtils(): Utils;
+}
+
+//dependent component
+@Component(dependencies = [AppComponent::class] ,modules = [])
+interface FeatureComponent {
+    // context - allowed
+    // provideUtils - allowed
+
+    fun context(): Context;
+}
+
+//dependent component
+@Component(dependencies = [FeatureComponent ::class] ,modules = [])
+interface FeatureComponent {
+    // only context - allowed (only context has getter in parent component)
+}
+```
+
+Для того чтобы получить дочерний компонент нужно передать ему его зависимости (родительский компонент)
+
+```kotlin
+val appComponent: AppComponent = DaggerAppComponent.builder().build()
+
+val featureComponent: FeatureComponent = DaggerFeatureComponent.builder()
+                                                               .appComponent(appComponent)
+                                                               .build()
+```
+
 
 ## Lazy
 
@@ -295,6 +349,7 @@ interface AppComponent {
 
 ```
 
+
 ## @Qualifier
 
 Если необходимы разные объекты одного типа
@@ -345,13 +400,9 @@ interface AppComponent {
 ```
 
 
-
-
-
 ## @Singleton
 
 Это Scope-аннотация, предоставляемая Даггером. Если перед методом, который провайдит зависимость, поместить @Singleton, то Даггер при инициализации Компонента, создаст единственный экземпляр помеченной зависимости, то есть синглтон. И при каждом затребовании данной зависимости будет предоставлять этот единственный экземпляр.
-
 
 
 ## @Scope
@@ -366,13 +417,20 @@ interface AppComponent {
 4. Все scope-аннотации в рамках одного компонента (то есть для всех модулей с provide-методами, входящих в состав Компонента, и у самого Компонента) должны быть одинаковыми.
 
 
+## @Reusable
+
+Область, которая указывает, что объект, возвращаемый привязкой, может (но не обязан) быть повторно использован.
+
+Для каждого компонента, который использует @Reusable зависимость, данная зависимость кешируется отдельно
 
 
-
-
-@Documented
+@Bind
 @Retention(RUNTIME)
 
 
-https://medium.com/android-news/7-steps-to-implement-dagger-2-in-android-dabc16715a3a
+
+[7 steps to implement Dagger 2 in Android](https://medium.com/android-news/7-steps-to-implement-dagger-2-in-android-dabc16715a3a)<br/>
+[Dagger 2. Часть первая. Основы, создание графа зависимостей, Scopes](https://habr.com/ru/post/279125/)<br/>
+[Dagger 2. Часть вторая. Custom scopes, Component dependencies, Subcomponents](https://habr.com/ru/post/279641/)<br/>
+[Dagger 2. Часть третья. Новые грани возможного](https://habrahabr.ru/post/279125/)<br/>
 
