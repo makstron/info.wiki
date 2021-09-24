@@ -14,7 +14,7 @@
 ### [--DI](https://github.com/makstron/info/wiki/Di)
 #### [----DI vs Service-Locator](https://github.com/makstron/info/wiki/DI--vs--Service-Locator)
 #### [----Koin](https://github.com/makstron/info/wiki/Koin)
-#### [*---Dagger](https://github.com/makstron/info/wiki/Dagger)
+#### [*---Dagger 2](https://github.com/makstron/info/wiki/Dagger)
 #### [*---Koin vs Dagger](https://github.com/makstron/info/wiki/Koin-vs-Dagger)
 
 
