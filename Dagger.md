@@ -1,5 +1,8 @@
 Dagger is a fully static, compile-time dependency injection framework for Java, Kotlin, and Android.
 
+* [Setup](https://github.com/makstron/info/wiki/Dagger/#setup)
+* [@Inject](https://github.com/makstron/info/wiki/Dagger/#inject)
+
 ## Setup
 
 ```gradle
@@ -109,8 +112,44 @@ interface AppComponent{
 }
 ```
 
+### @Component.Builder
 
-## SubComponent
+Builder - интерфейс или абстрактный клас внутри компонента помеченый анотацией Builder. Dagger генерирует класс билдер для компонента или сабКомпонента @SubComponent.Builder.<br/>
+Билдер должен содержать один метод с возвращаемым типом компонента(AppComponent).<br/>
+Остальные методы должны возвращать Builder
+
+
+```kotlin
+@Component.Builder
+interface Builder {
+
+    @BindsInstance
+    fun app(app: App): Builder
+
+    fun build(): AppComponent
+}
+```
+```kotlin
+DaggerAppComponent
+        .builder()
+        .app(app)
+        .build()
+```
+
+
+### @BindsInstance
+
+Позволяет поместить внешнюю зависимость в граф зависимостей, после чего она будет доступна для инджекта в другие зависимости
+
+Если принимается одаковый тип в двух @BindsInstance то можно добавить квалификаторы
+```kotlin
+@BindsInstance
+fun app(@HostUrl url: String): Builder
+fun app(@AppId appId: String): Builder
+```
+
+
+## @SubComponent
 
 Сабкомпоненты - это просто компоненты, которые наследуют и расширяют родительский компонент. Т.е. кроме объектов в своих модулях, они видят и все объекты из модулей родительского компонента. 
 
