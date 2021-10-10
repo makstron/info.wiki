@@ -1,11 +1,14 @@
 It is Service Locator, not a DI. But can be used as a DI.
 
+[Koin home page](https://insert-koin.io/)
+
+
 ### [Setup](https://insert-koin.io/docs/setup/v2)
 
 Current Version
 ```gradle
 // latest version
-koin_version = '2.2.2'
+koin_version = '3.1.2'
 ```
 
 Core features
