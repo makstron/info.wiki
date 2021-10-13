@@ -1,7 +1,7 @@
 # Generating
 Породжувальні патерни проектування
 
-| Pattern name   <img width=180/>        |   <img width=220/>       | Description                                  |
+| Pattern name   <img width=180/>        |   <img width=230/>       | Description                                  |
 | -------------------------------------- | ------------------------ | -------------------------------------------- |
 | **Factory Method** <br> Фабричний метод  | ![](https://refactoring.guru/images/patterns/cards/factory-method-mini.png)     | Визначає загальний інтерфейс для створення об'єктів у суперкласі, дозволяючи підкласам змінювати тип створюваних об'єктів.     |
 | **Abstract Factory** <br> Абстрактна фабрика  | ![](https://refactoring.guru/images/patterns/cards/abstract-factory-mini.png)     | Дає змогу створювати сімейства пов’язаних об’єктів, не прив’язуючись до конкретних класів створюваних об’єктів.     |
@@ -14,7 +14,7 @@
 # Structura
 Структурні патерни проектування
 
-| Pattern name   <img width=180/>        |   <img width=220/>       | Description                                  |
+| Pattern name   <img width=180/>        |   <img width=230/>       | Description                                  |
 | -------------------------------------- | ------------------------ | -------------------------------------------- |
 | **Adapter** <br> Адаптер  | ![](https://refactoring.guru/images/patterns/cards/adapter-mini.png)     | Дає змогу об’єктам із несумісними інтерфейсами працювати разом.     |
 | **Bridge** <br> Міст  | ![](https://refactoring.guru/images/patterns/cards/bridge-mini.png)     | Розділяє один або кілька класів на дві окремі ієрархії — абстракцію та реалізацію, дозволяючи змінювати код в одній гілці класів, незалежно від іншої.     |
@@ -30,7 +30,7 @@
 # Behavioral
 Поведінкові патерни проектування
 
-| Pattern name   <img width=180/>        |   <img width=220/>       | Description                                  |
+| Pattern name   <img width=180/>        |   <img width=230/>       | Description                                  |
 | -------------------------------------- | ------------------------ | -------------------------------------------- |
 | **Chain of Responsibility** <br> Ланцюжок обов'язків       | ![](https://refactoring.guru/images/patterns/cards/chain-of-responsibility-mini.png)     | Дає змогу передавати запити послідовно ланцюжком обробників. Кожен наступний обробник вирішує, чи може він обробити запит сам і чи варто передавати запит далі ланцюжком.     |
 | **Command** <br> Команда  | ![](https://refactoring.guru/images/patterns/cards/command-mini.png)     | Перетворює запити на об'єкти, дозволяючи передавати їх як аргументи під час виклику методів, ставити запити в чергу, логувати їх, а також підтримувати скасування операцій.     |
