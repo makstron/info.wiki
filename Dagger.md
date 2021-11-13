@@ -8,7 +8,6 @@ Dagger is a fully static, compile-time dependency injection framework for Java, 
 * [@Component.Builder](#componentbuilder)
 * [@BindsInstance](#bindsinstance)
 * [@SubComponent](#subcomponent)
-* [@Component Dependencies](#component-dependencies)
 * [Lazy](#lazy)
 * [Provider](#provider)
 * [@Named](#named)
@@ -426,6 +425,12 @@ interface AppComponent {
 
 
 @Bind
+@Multibind
+@IntoSet
+@ElementsIntoSet
+@IntoMap
+
+@assisted injection
 @Retention(RUNTIME)
 
 
