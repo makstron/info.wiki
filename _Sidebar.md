@@ -2,8 +2,9 @@
 ### [--OOP](https://github.com/makstron/info/wiki/OOP)
 ### [--SOLID](https://github.com/makstron/info/wiki/SOLID)
 ### [--GRASP](https://github.com/makstron/info/wiki/GRASP)
-### [--GOF Patterns](https://github.com/makstron/info/wiki/GOF-patterns)
 ### [--GOF Patterns Short](https://github.com/makstron/info/wiki/GOF-Patterns-Short)
+### [--GOF Patterns](https://github.com/makstron/info/wiki/GOF-patterns)
+
 
 ## [Kotlin](https://github.com/makstron/info/wiki/Kotlin)
 ### [--Coroutines](https://github.com/makstron/info/wiki/Coroutines)
