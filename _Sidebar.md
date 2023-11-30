@@ -1,6 +1,7 @@
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
 ### [--OOP](https://github.com/makstron/info/wiki/OOP)
 ### [--SOLID](https://github.com/makstron/info/wiki/SOLID)
+### [--MV(X)](https://github.com/makstron/info/wiki/MV(X))
 ### [--GRASP](https://github.com/makstron/info/wiki/GRASP)
 ### [--GOF Patterns Short](https://github.com/makstron/info/wiki/GOF-Patterns-Short)
 ### [--GOF Patterns](https://github.com/makstron/info/wiki/GOF-patterns)
