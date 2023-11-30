@@ -51,6 +51,18 @@ This pattern based on MVC and MVP which attempts to more clearly separate the de
 > * The ViewModel doesn`t have any knowledge of its View
 > * The View is not aware of the Model. The ViewModel updates the View
 
+## Summary
+
+| MVC                                    | MVP                      | MVVM                                  |
+| -------------------------------------- | ------------------------ | ------------------------------------- |
+| * Input is directed to the Controller<br /> * The View doesn`t have any knowledge of the Controller<br /> * The View is aware of the Model it is expecting to pass on to it | * Input is directed to the View<br /> * The View holds the reference to its Presenter and the Presenter is aware of its View<br /> * The View is not aware of the Model. The Presenter updates the Model | * Input is directed to the View<br /> * The ViewModel doesn`t have any knowledge of its View<br /> * The View is not aware of the Model. The ViewModel updates the View |
+
+|--                      | MVC                                    | MVP                      | MVVM                                  |
+| ---                    | -------------------------------------- | ------------------------ | ------------------------------------- |
+| Performance Evaluation | | * Data binding in MVVM creates an additional overload that could drastically affect its performance when performing complex tasks. | |
+| Compatibility          | | | * the best of the lot due to its data-binding |
+| Modifiability          | | | * |
+
 
 Sources:\
 [MVC vs MVP vs MVVM (Medium)](https://levelup.gitconnected.com/mvc-vs-mvp-vs-mvvm-35e0d4b933b4)
