@@ -1,4 +1,4 @@
-## [Theory](https://github.com/makstron/info/wiki/Theory)
+## [Architecture](https://github.com/makstron/info/wiki/Theory)
 ### [--OOP](https://github.com/makstron/info/wiki/OOP)
 ### [--SOLID](https://github.com/makstron/info/wiki/SOLID)
 ### [--MV(X)](https://github.com/makstron/info/wiki/MV(X))
@@ -14,7 +14,7 @@
 
 ## [Java](https://github.com/makstron/info/wiki/Java)
 
-## [Architecture](https://github.com/makstron/info/wiki/Architecture)
+## [DI](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
 #### [----DI vs Service-Locator](https://github.com/makstron/info/wiki/DI--vs--Service-Locator)
 #### [----Koin](https://github.com/makstron/info/wiki/Koin)
