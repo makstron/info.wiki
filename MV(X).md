@@ -10,3 +10,4 @@ TimeLine\
 MVC -> MVP -> MVVM -> MV?
 
 ### Model-View-Controller
+![](https://raw.githubusercontent.com/makstron/info/main/MATERIALS/Theory/MVX/MVC_1.webp)
