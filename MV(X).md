@@ -5,3 +5,8 @@ The aim of these architectures is to separate the responsibilities of visualizin
   > * Flexibility
   > * Testability
   > * Maintainability
+
+TimeLine\
+MVC -> MVP -> MVVM -> MV?
+
+### Model-View-Controller
