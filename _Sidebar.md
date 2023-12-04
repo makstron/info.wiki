@@ -15,8 +15,8 @@
 ## [Java](https://github.com/makstron/info/wiki/Java)
 
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
-### [--Sorting](https://github.com/makstron/info/wiki/Sorting)
 ### [--Complexity](https://github.com/makstron/info/wiki/Complexity)
+### [--Sorting](https://github.com/makstron/info/wiki/Sorting)
 
 ## [DI](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
