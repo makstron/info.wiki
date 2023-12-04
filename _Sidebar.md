@@ -1,4 +1,4 @@
-## [Architecture](https://github.com/makstron/info/wiki/Theory)
+## [Architecture]()
 ### [--OOP](https://github.com/makstron/info/wiki/OOP)
 ### [--SOLID](https://github.com/makstron/info/wiki/SOLID)
 ### [--MV(X)](https://github.com/makstron/info/wiki/MV(X))
@@ -13,6 +13,10 @@
 #### [----Concurrency](https://github.com/makstron/info/wiki/Concurrency)
 
 ## [Java](https://github.com/makstron/info/wiki/Java)
+
+## [Theory](https://github.com/makstron/info/wiki/Theory)
+### [Sorting](https://github.com/makstron/info/wiki/Sorting)
+### [Complication](https://github.com/makstron/info/wiki/Complication)
 
 ## [DI](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
