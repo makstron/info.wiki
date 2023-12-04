@@ -16,7 +16,7 @@
 
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
 ### [--Sorting](https://github.com/makstron/info/wiki/Sorting)
-### [--Complication](https://github.com/makstron/info/wiki/Complication)
+### [--Complexity](https://github.com/makstron/info/wiki/Complexity)
 
 ## [DI](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
