@@ -17,6 +17,7 @@
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
 ### [--Complexity](https://github.com/makstron/info/wiki/Complexity)
 ### [--Sorting](https://github.com/makstron/info/wiki/Sorting)
+### [--Cache](https://github.com/makstron/info/wiki/Cache)
 
 ## [DI](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
