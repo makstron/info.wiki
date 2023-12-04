@@ -1,0 +1,1 @@
+![Structures](https://raw.githubusercontent.com/makstron/info/main/MATERIALS/Algorithms/java_datastructures.webp)
