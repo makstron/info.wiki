@@ -29,5 +29,9 @@
 > ARC is a self-tuning cache algorithm that combines aspects of LRU and LFU. It dynamically adjusts its behavior based on the recent access patterns
 
 
-
+\
+\
+\
+\
+\
 https://habr.com/ru/companies/surfingbird/articles/306252/
