@@ -1,6 +1,8 @@
 ## LRU (Least Recently Used)
 > не использованный дольше всех вылетает из кеша
 
+[LRU](https://github.com/makstron/info/blob/main/codebase/src/main/kotlin/com/klim/cache/lru/LRU.kt)
+
 
 ## MRU (Most Recently Used)
 > последний использованный вылетает из кеша (специфичный кейс, бережем старье) OPPOSIT to LRU
