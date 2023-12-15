@@ -37,6 +37,12 @@
 
 ## [Network](https://github.com/makstron/info/wiki/Network)
 ### [--REST](https://github.com/makstron/info/wiki/REST)
+### [--SOAP](https://github.com/makstron/info/wiki/SOAP)
+### [--GraphQL](https://github.com/makstron/info/wiki/GraphQL)
+### [--RPC](https://github.com/makstron/info/wiki/RPC)
+### [--MOM](https://github.com/makstron/info/wiki/MOM)
+### [--WebSocket](https://github.com/makstron/info/wiki/WebSocket)
+
 
 ***
 
