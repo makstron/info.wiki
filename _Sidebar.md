@@ -27,6 +27,8 @@
 #### [*---Dagger 2](https://github.com/makstron/info/wiki/Dagger)
 #### [*---Koin vs Dagger](https://github.com/makstron/info/wiki/Koin-vs-Dagger)
 
+## [Network](https://github.com/makstron/info/wiki/Network)
+
 ## [Android](https://github.com/makstron/info/wiki/Android)
 
 ## [Testing](https://github.com/makstron/info/wiki/Testing)
