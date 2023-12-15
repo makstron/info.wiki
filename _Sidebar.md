@@ -14,6 +14,8 @@
 #### [----Scope](https://github.com/makstron/info/wiki/Scope)
 #### [----Concurrency](https://github.com/makstron/info/wiki/Concurrency)
 
+***
+
 ## [Java](https://github.com/makstron/info/wiki/Java)
 
 ## [Theory](https://github.com/makstron/info/wiki/Theory)
@@ -22,6 +24,8 @@
 ### [--Sorting](https://github.com/makstron/info/wiki/Sorting)
 ### [--Cache](https://github.com/makstron/info/wiki/Cache)
 
+***
+
 ## [DI](https://github.com/makstron/info/wiki/Architecture)
 ### [--DI](https://github.com/makstron/info/wiki/Di)
 #### [----DI vs Service-Locator](https://github.com/makstron/info/wiki/DI--vs--Service-Locator)
@@ -29,10 +33,16 @@
 #### [*---Dagger 2](https://github.com/makstron/info/wiki/Dagger)
 #### [*---Koin vs Dagger](https://github.com/makstron/info/wiki/Koin-vs-Dagger)
 
+***
+
 ## [Network](https://github.com/makstron/info/wiki/Network)
 ### [--REST](https://github.com/makstron/info/wiki/REST)
 
+***
+
 ## [Android](https://github.com/makstron/info/wiki/Android)
+
+***
 
 ## [Testing](https://github.com/makstron/info/wiki/Testing)
 
@@ -44,3 +54,4 @@
 ### [-- Google Truth](https://github.com/makstron/info/wiki/Google-Truth)
 ### [-- Mockito](https://github.com/makstron/info/wiki/Mockito)
 
+***
