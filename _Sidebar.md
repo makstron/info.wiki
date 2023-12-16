@@ -45,6 +45,7 @@
 ### [--gRPC](https://github.com/makstron/info/wiki/gRPC)
 ### [--MOM](https://github.com/makstron/info/wiki/MOM)
 ### [--WebSocket](https://github.com/makstron/info/wiki/WebSocket)
+### [--DatagramSocket](https://github.com/makstron/info/wiki/DatagramSocket)
 
 
 ***
