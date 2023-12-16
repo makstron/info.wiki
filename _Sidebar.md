@@ -38,7 +38,7 @@
 ***
 
 ## [Network](https://github.com/makstron/info/wiki/Network)
-### [--TCP_UDP](https://github.com/makstron/info/wiki/TCP_UDP)
+### [--TCP UDP](https://github.com/makstron/info/wiki/TCP-UDP)
 ### [--REST](https://github.com/makstron/info/wiki/REST)
 ### [--SOAP](https://github.com/makstron/info/wiki/SOAP)
 ### [--GraphQL](https://github.com/makstron/info/wiki/GraphQL)
