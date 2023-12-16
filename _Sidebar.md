@@ -70,3 +70,5 @@
 ### [-- Mockito](https://github.com/makstron/info/wiki/Mockito)
 
 ***
+
+## [Management](https://github.com/makstron/info/wiki/Management)
