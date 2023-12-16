@@ -15,6 +15,7 @@ TCP також має такі недоліки:
 * Швидкість: TCP є менш швидким, ніж UDP, оскільки він додає додаткову інформацію до сегмента.
 * Ефективність: TCP є менш ефективним, ніж UDP, оскільки він витрачає час на перевірку помилок та контроль потоку.
 
+![TCP-Osi-encapsulation](https://github.com/makstron/info/blob/main/MATERIALS/Network/TCP-Osi-encapsulation.gif)
 
 # UDP
 
