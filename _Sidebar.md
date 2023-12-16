@@ -39,7 +39,7 @@
 ### [--REST](https://github.com/makstron/info/wiki/REST)
 ### [--SOAP](https://github.com/makstron/info/wiki/SOAP)
 ### [--GraphQL](https://github.com/makstron/info/wiki/GraphQL)
-### [--RPC](https://github.com/makstron/info/wiki/RPC)
+### [--gRPC](https://github.com/makstron/info/wiki/gRPC)
 ### [--MOM](https://github.com/makstron/info/wiki/MOM)
 ### [--WebSocket](https://github.com/makstron/info/wiki/WebSocket)
 
