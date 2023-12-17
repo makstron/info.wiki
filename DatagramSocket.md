@@ -1,0 +1,1 @@
+https://www.digi.com/resources/documentation/digidocs/90001537/references/r_android_udp_client.htm%3FTocPath%3DCategories%257CAndroid%257C_____7
