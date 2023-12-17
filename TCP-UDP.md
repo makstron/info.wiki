@@ -17,6 +17,8 @@ TCP також має такі недоліки:
 
 ![TCP-Osi-encapsulation](https://github.com/makstron/info/blob/main/MATERIALS/Network/TCP-Osi-encapsulation.gif)
 
+[TCP handshake description](https://medium.com/@kusal95/tcp-3-way-handshake-process-1fd9a056a2f4)
+
 # UDP
 
 UDP – це абревіатура від User Datagram Protocol, що перекладається як Протокол датаграм користувача. Це протокол транспортного рівня мережі Інтернет, який використовується для передачі даних без підтвердження доставки. UDP є необов’язковим протоколом, який використовується для передачі даних, які не потребують надійного зв’язку, таких як потокове відео та аудіо, ігри в режимі реального часу та мережеві додатки, такі як DNS.
