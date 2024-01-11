@@ -13,3 +13,6 @@ Security on the transport layer
 * Built for push communication
 * Suitable for constrained devices
 
+
+
+https://www.youtube.com/playlist?list=PLRkdoPznE1EMXLW6XoYLGd4uUaB6wB0wd
