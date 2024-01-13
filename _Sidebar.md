@@ -57,7 +57,7 @@
 
 ***
 
-[Compose](https://github.com/makstron/info/wiki/Compose)
+## [Compose](https://github.com/makstron/info/wiki/Compose)
 
 ***
 
