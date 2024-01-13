@@ -57,7 +57,7 @@
 
 ***
 
-[Compose-First-steps](https://github.com/makstron/info/wiki/Compose-First-steps)
+[Compose](https://github.com/makstron/info/wiki/Compose)
 
 ***
 
