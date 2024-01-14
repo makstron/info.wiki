@@ -4,7 +4,7 @@ Testing
 ![Testing pyramid](https://github.com/makstron/info/blob/main/MATERIALS/Testing/agile_testing_pyramid.png)
 
 
-* [Unit testing](https://github.com/makstron/info/wiki/Testing/_edit#unit-testing-1)
+* [Unit testing](https://github.com/makstron/info/wiki/Testing#unit-testing)
 * ## Component testing
 
 
