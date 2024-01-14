@@ -8,6 +8,7 @@ Agile testing pyramid
 * [Unit testing](https://github.com/makstron/info/wiki/Testing#unit-testing)
 * [Component testing](https://github.com/makstron/info/wiki/Testing#component-testing)
 * [Integration testing](https://github.com/makstron/info/wiki/Testing#integration-testing)
+* [System testing](https://github.com/makstron/info/wiki/Testing#system-testing)
 
 
 ## Unit testing
@@ -51,10 +52,16 @@ Can involve testing modules, subsystems, or entire applications.
 
 > Examples: Testing data transfer between a database and a web service, verifying communication between modules in a system.
 
+<br />
 
 
+## System testing
 
-<br /><br /><br /><br /><br />
+Verifies the overall system behavior and functionality, including interactions with external systems.
 
-* With unit testing, we only validate if software components function well as a single unit. 
-* With integration testing, we want to see HOW those units work together and find out if there are code conflicts between them.
+* Focuses on end-to-end functionality, performance, and usability.
+* Often involves testing non-functional requirements such as security, reliability, and compatibility.
+
+> Examples: Testing a complete web application, validating a software installation process, performing load testing.
+
+
