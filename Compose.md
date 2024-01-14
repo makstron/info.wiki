@@ -10,6 +10,16 @@ Declarative
 
 
 
+## Effect Handlers
+* LaunchEffect
+* rememberCoroutineScope
+* rememberUpdatedState
+* DisposableEffect
+* SideEffect
+* produceState
+* derivedStateOf
+* snapshotFlow
+
 
 https://stackoverflow.com/questions/59368360/how-to-use-compose-inside-fragment
 
