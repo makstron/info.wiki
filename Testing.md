@@ -1,5 +1,7 @@
 
-<img src="https://github.com/makstron/info/blob/main/MATERIALS/Testing/agile_testing_pyramid.png" alt="drawing" width="600"/>
+<img src="https://github.com/makstron/info/blob/main/MATERIALS/Testing/agile_testing_pyramid.png" alt="Agile testing pyramid" width="600"/>
+
+Agile testing pyramid
 
 <br /><br />
 
