@@ -17,13 +17,13 @@ Declarative
 * DisposableEffect
 * SideEffect
 * produceState
-* derivedStateOf
+* derivedStateOf - save some computation until parameters for computation the same
 * snapshotFlow
 
 https://www.youtube.com/watch?v=gxWcfz3V2QE&ab_channel=PhilippLackner 
 
 
-
+***
 
 https://stackoverflow.com/questions/59368360/how-to-use-compose-inside-fragment
 
