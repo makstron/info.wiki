@@ -1,10 +1,11 @@
 
-<img src="https://github.com/makstron/info/blob/main/MATERIALS/Testing/agile_testing_pyramid.png" alt="drawing" width="700"/>
+<img src="https://github.com/makstron/info/blob/main/MATERIALS/Testing/agile_testing_pyramid.png" alt="drawing" width="600"/>
 
 <br /><br />
 
 * [Unit testing](https://github.com/makstron/info/wiki/Testing#unit-testing)
 * [Component testing](https://github.com/makstron/info/wiki/Testing#component-testing)
+* [Integration testing](https://github.com/makstron/info/wiki/Testing#integration-testing)
 
 
 ## Unit testing
@@ -37,6 +38,16 @@ Approaches:
 <br />
 
 
+## Integration testing
+
+Integration testing combines the individual software modules and tests them together as a group. It verifies whether or not the modules and services that make up your software work well together while exposing any defects in how they interact. This is especially important when different developers have worked on different components.
+
+* Checks how multiple units or components interact together.
+* Focuses on interfaces and data flow between components, ensuring they work together correctly.
+
+Can involve testing modules, subsystems, or entire applications.
+
+> Examples: Testing data transfer between a database and a web service, verifying communication between modules in a system.
 
 
 
