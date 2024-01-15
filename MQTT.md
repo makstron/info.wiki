@@ -16,5 +16,11 @@ Security on the transport layer
 * Suitable for constrained devices
 
 
+Brokers:
+* Eclipse Paho
+* HiveMQ
 
-https://www.youtube.com/playlist?list=PLRkdoPznE1EMXLW6XoYLGd4uUaB6wB0wd
+
+[HiveMQ: MQTT Essentials](https://www.youtube.com/playlist?list=PLRkdoPznE1EMXLW6XoYLGd4uUaB6wB0wd)
+https://www.hivemq.com/mqtt/
+https://mqtt.org/getting-started/
