@@ -36,6 +36,8 @@ Action может делать в принципе всё что угодно, �
 Commit, pull request, comment, tag - все эти события могут быть использованы в ваших скриптах как триггер для старта каких-то действий.\
 Еще workflow может быть настроен на ручной запуск и запуск по cron расписанию
 
+[FAst first steps (Habr)](https://habr.com/ru/companies/tuturu/articles/530260/)
+
 
 <br />
 <br />
