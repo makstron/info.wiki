@@ -53,7 +53,7 @@
 ***
 
 ## [DB](https://github.com/makstron/info/wiki/DB)
-### [--](https://github.com/makstron/info/wiki/)
+### [--SQLite](https://github.com/makstron/info/wiki/SQLite)
 
 ***
 
