@@ -1,4 +1,4 @@
-### [Architecture]()
+#### [Architecture]()
 |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [OOP](https://github.com/makstron/info/wiki/OOP)\
 |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [SOLID](https://github.com/makstron/info/wiki/SOLID)\
 |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [MV(X)](https://github.com/makstron/info/wiki/MV(X))\
@@ -9,10 +9,10 @@
 
 ***
 
-## [Kotlin](https://github.com/makstron/info/wiki/Kotlin)
-### [--Coroutines](https://github.com/makstron/info/wiki/Coroutines)
-#### [----Scope](https://github.com/makstron/info/wiki/Scope)
-#### [----Concurrency](https://github.com/makstron/info/wiki/Concurrency)
+#### [Kotlin](https://github.com/makstron/info/wiki/Kotlin)
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Coroutines](https://github.com/makstron/info/wiki/Coroutines)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Scope](https://github.com/makstron/info/wiki/Scope)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Concurrency](https://github.com/makstron/info/wiki/Concurrency)
 
 ***
 
