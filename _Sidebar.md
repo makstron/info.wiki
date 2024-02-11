@@ -16,15 +16,15 @@
 
 ***
 
-## [Java](https://github.com/makstron/info/wiki/Java)
+#### [Java](https://github.com/makstron/info/wiki/Java)
 
 ***
 
-## [Theory](https://github.com/makstron/info/wiki/Theory)
-### [--Data Structures](https://github.com/makstron/info/wiki/Data-structures)
-### [--Complexity](https://github.com/makstron/info/wiki/Complexity)
-### [--Sorting](https://github.com/makstron/info/wiki/Sorting)
-### [--Cache](https://github.com/makstron/info/wiki/Cache)
+#### [Theory](https://github.com/makstron/info/wiki/Theory)
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Data Structures](https://github.com/makstron/info/wiki/Data-structures)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Complexity](https://github.com/makstron/info/wiki/Complexity)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Sorting](https://github.com/makstron/info/wiki/Sorting)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Cache](https://github.com/makstron/info/wiki/Cache)
 
 ***
 
@@ -52,8 +52,8 @@
 
 ***
 
-## [DB](https://github.com/makstron/info/wiki/DB)
-### [--SQLite](https://github.com/makstron/info/wiki/SQLite)
+#### [DB](https://github.com/makstron/info/wiki/DB)
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [SQLite](https://github.com/makstron/info/wiki/SQLite)
 
 ***
 
