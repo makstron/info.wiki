@@ -28,12 +28,13 @@
 
 ***
 
-## [DI](https://github.com/makstron/info/wiki/Architecture)
-### [--DI](https://github.com/makstron/info/wiki/Di)
-#### [----DI vs Service-Locator](https://github.com/makstron/info/wiki/DI--vs--Service-Locator)
-#### [----Koin](https://github.com/makstron/info/wiki/Koin)
-#### [*---Dagger 2](https://github.com/makstron/info/wiki/Dagger)
-#### [*---Koin vs Dagger](https://github.com/makstron/info/wiki/Koin-vs-Dagger)
+#### [DI](https://github.com/makstron/info/wiki/DI)
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [DI vs Service-Locator](https://github.com/makstron/info/wiki/DI--vs--Service-Locator)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Dagger vs Koin](https://github.com/makstron/info/wiki/Koin-vs-Dagger)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Dagger 2](https://github.com/makstron/info/wiki/Dagger)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Koin](https://github.com/makstron/info/wiki/Koin)\
+
+
 
 ***
 
