@@ -2,7 +2,7 @@
 
 Виконуються після композиції
 
-* LaunchedEffect - run suspend functions in the scope of a composable
+* LaunchedEffect - run suspend functions in the scope of a composable (привязаний до докального скоупу, виконується при першій композиції)
 * rememberCoroutineScope -  obtain a composition-aware scope to launch a coroutine outside a composable
 * rememberUpdatedState - reference a value in an effect that shouldn't restart if the value changes
 * DisposableEffect - effects that require cleanup
