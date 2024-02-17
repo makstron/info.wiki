@@ -7,6 +7,14 @@ Use one of those builders
 * **staticCompositionLocalOf** - зазвичай потрібен, коли Composition Local використовується величезною кількістю componable-функцій і значення навряд чи змінюватиметься. Приклади реалізації: LocalContext, LocalLifecycleOwner
 
 ```kotlin
+val LocalAppColorShame = staticCompositionLocalOf {
+    AppColorScheme(
+        oneColor = Color.Unspecified
+    )
+}
+```
+
+```kotlin
 CompositionLocalProvider(
     LocalAppColorShame provides colorScheme,
 ) {
