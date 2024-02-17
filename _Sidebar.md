@@ -37,17 +37,21 @@
 
 ***
 
-## [Network](https://github.com/makstron/info/wiki/Network)
-### [--TCP UDP](https://github.com/makstron/info/wiki/TCP-UDP)
-### [--MQTT](https://github.com/makstron/info/wiki/MQTT)
-### [--REST](https://github.com/makstron/info/wiki/REST)
-### [--SOAP](https://github.com/makstron/info/wiki/SOAP)
-### [--GraphQL](https://github.com/makstron/info/wiki/GraphQL)
-### [--gRPC](https://github.com/makstron/info/wiki/gRPC)
-### [--MOM](https://github.com/makstron/info/wiki/MOM)
-### [--WebSocket](https://github.com/makstron/info/wiki/WebSocket)
-### [--DatagramSocket](https://github.com/makstron/info/wiki/DatagramSocket)
-### [--SSL TLS](https://github.com/makstron/info/wiki/SSL-TLS)
+#### [Network](https://github.com/makstron/info/wiki/Network)
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [OSI](https://github.com/makstron/info/wiki/OSI)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Application Layer](https://github.com/makstron/info/wiki/OSI-Application-Layer)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [MQTT](https://github.com/makstron/info/wiki/MQTT)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Transport Layer](https://github.com/makstron/info/wiki/OSI-Transport-Layer)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [TCP UDP](https://github.com/makstron/info/wiki/TCP-UDP)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Comunication protocols](https://github.com/makstron/info/wiki/Comunication-protocols)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [REST](https://github.com/makstron/info/wiki/REST)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [SOAP](https://github.com/makstron/info/wiki/SOAP)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [GraphQL](https://github.com/makstron/info/wiki/GraphQL)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [gRPC](https://github.com/makstron/info/wiki/gRPC)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [WebSocket](https://github.com/makstron/info/wiki/WebSocket)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [DatagramSocket(UDP)](https://github.com/makstron/info/wiki/DatagramSocket)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Security](https://github.com/makstron/info/wiki/Security)\
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [SSL TLS](https://github.com/makstron/info/wiki/SSL-TLS)
 
 
 ***
