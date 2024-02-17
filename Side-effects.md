@@ -1,10 +1,12 @@
 ## Side-effects
 
+Виконуються після композиції
+
 * LaunchedEffect - run suspend functions in the scope of a composable
 * rememberCoroutineScope -  obtain a composition-aware scope to launch a coroutine outside a composable
 * rememberUpdatedState - reference a value in an effect that shouldn't restart if the value changes
 * DisposableEffect - effects that require cleanup
-* SideEffect - publish Compose state to non-Compose code
+* SideEffect - публікує Compose state в non-Compose код (виконується щоразу)
 * produceState - convert non-Compose state into Compose state
 * derivedStateOf - convert one or multiple state objects into another state (save some computation until parameters for computation the same)
 * snapshotFlow - convert Compose's State into Flows
