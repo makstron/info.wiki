@@ -16,6 +16,8 @@
 
 Generics не завжди інваріантні
 
+> PECS (Producer Extends Consumer Super)
+
 ```kotlin
 class A { }
 class B extends A { }
