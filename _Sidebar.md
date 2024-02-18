@@ -16,7 +16,7 @@
 ***
 
 #### [Java](https://github.com/makstron/info/wiki/Java)
-
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Generics](https://github.com/makstron/info/wiki/Generics)
 ***
 
 #### [Theory](https://github.com/makstron/info/wiki/Theory)
