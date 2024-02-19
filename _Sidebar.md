@@ -63,7 +63,7 @@
 
 #### [Compose](https://github.com/makstron/info/wiki/Compose)
 |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [Side-effects](https://github.com/makstron/info/wiki/Side-effects)\
-|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [CompositionLocal](https://github.com/makstron/info/wiki/CompositionLocal)
+|‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [CompositionLocal](https://github.com/makstron/info/wiki/CompositionLocal)\
 |‎ ‎ ‎‎ ‎ ‎ ‎ ‎  [State](https://github.com/makstron/info/wiki/State)
 
 ***
