@@ -1,0 +1,1 @@
+https://blog.sentry.io/how-to-handle-android-exceptions-and-avoid-application-crashes/
