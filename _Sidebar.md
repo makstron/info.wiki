@@ -87,3 +87,4 @@
 ***
 ## [CI CD](https://github.com/makstron/info/wiki/CI-CD)
 ## [Management](https://github.com/makstron/info/wiki/Management)
+## [Exceptions](https://github.com/makstron/info/wiki/Exceptions)
